@@ -6,6 +6,20 @@ Accompanying nearly every new NixMash Spring feature is an accompanying blog pos
 
 The NixMash Spring Changelist is [located here](http://nixmashspring.daveburkevt.com/x/html/changelist.html).
 
+###Technologies###
+
+&nbsp; | &nbsp; | &nbsp; | &nbsp;
+| --- | --- | --- | --- |
+| Spring Boot | Spring Data JPA | Spring Solr | Spring Web MVC |
+| Spring Security | Spring Social | Hibernate | Mockito |
+| Json | Gradle | Spring Mail | Jsoup |
+| Multi-Profile Configurations | JPA Auditing | Webjars | Dandelion |
+| Velocity Templating | @PreAuthorize Method Security | REST Templates | RSS View Resolver |
+| Custom Validators | @Controller Advice | Custom Exception Handling | Tagging with Typeahead |
+| JPA @NamedQueries | @JPA @NamedNativeQueries | Bootstrap3 | Responsive Admin Dashboard |
+| RSS w/ AbstractRSSView | Thymeleaf | | |
+
+
 
 
 
